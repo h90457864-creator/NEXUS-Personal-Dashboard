@@ -1,0 +1,4 @@
+project_id = "nexus"
+
+[functions.nexus-ai]
+verify_jwt = true
